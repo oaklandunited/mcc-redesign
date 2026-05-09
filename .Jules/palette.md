@@ -1,0 +1,3 @@
+## 2024-05-09 - Improving Accessible State for Custom Taxonomy Filters
+**Learning:** Custom taxonomy filters (like those built in shortcodes) often use a visual class like `.is-active` to denote the selected state. While sighted users see the difference, screen readers need `aria-current="page"` (or similar appropriate aria-current value) to programmatically understand which filter or page is currently selected. Simply changing the visual style is insufficient for a complete UX.
+**Action:** When building or modifying custom navigation or filter components, always ensure that visual "active" states are paired with the corresponding `aria-current` attribute.
