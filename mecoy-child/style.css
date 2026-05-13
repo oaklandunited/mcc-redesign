@@ -119,7 +119,14 @@ body {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   border-radius: 0;
-  transition: color var(--mecoy-base) var(--mecoy-ease);
+  transition: color var(--mecoy-base) var(--mecoy-ease),
+              box-shadow var(--mecoy-fast) var(--mecoy-ease),
+              outline var(--mecoy-fast) var(--mecoy-ease);
+}
+.mecoy-button .elementor-button:focus-visible {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px rgba(26, 43, 60, 0.1);
 }
 .mecoy-button .elementor-button::before {
   content: "";
@@ -249,12 +256,19 @@ body {
   padding-bottom: 4px;
   border-bottom: 1px solid transparent;
   transition: color var(--mecoy-base) var(--mecoy-ease),
-              border-color var(--mecoy-base) var(--mecoy-ease);
+              border-color var(--mecoy-base) var(--mecoy-ease),
+              outline var(--mecoy-fast) var(--mecoy-ease),
+              background-color var(--mecoy-fast) var(--mecoy-ease);
 }
 .mecoy-filter__item:hover,
 .mecoy-filter__item.is-active {
   color: var(--mecoy-navy);
   border-color: var(--mecoy-navy);
+}
+.mecoy-filter__item:focus-visible {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 4px;
+  border-radius: 2px;
 }
 
 /* =========================================================
