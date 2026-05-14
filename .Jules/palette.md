@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessibility and Focus for Taxonomy Filters
+**Learning:** Taxonomy filter lists with a visual "active" state often lack the proper semantic indicator (`aria-current="page"`) to inform screen reader users of the current selection. Furthermore, they often miss explicit `:focus-visible` styles which are critical for keyboard navigation.
+**Action:** When creating or updating filter bars or custom navigation elements, always pair the visual `.is-active` class with `aria-current="page"` and implement a `:focus-visible` state using a high-contrast outline to ensure keyboard accessibility.
