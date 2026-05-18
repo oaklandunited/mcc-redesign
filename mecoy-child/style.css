@@ -119,7 +119,12 @@ body {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   border-radius: 0;
-  transition: color var(--mecoy-base) var(--mecoy-ease);
+  transition: color var(--mecoy-base) var(--mecoy-ease),
+              box-shadow var(--mecoy-fast) var(--mecoy-ease);
+}
+.mecoy-button .elementor-button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(26, 43, 60, 0.2);
 }
 .mecoy-button .elementor-button::before {
   content: "";
@@ -202,13 +207,15 @@ body {
               transform var(--mecoy-base) var(--mecoy-ease),
               box-shadow var(--mecoy-base) var(--mecoy-ease);
 }
-.mecoy-card:hover {
+.mecoy-card:hover,
+.mecoy-card:focus-within {
   background: var(--mecoy-paper);
   transform: translateY(-2px);
   box-shadow: 0 12px 40px -20px rgba(26, 43, 60, 0.18);
 }
 .mecoy-card .arrow { transition: transform var(--mecoy-base) var(--mecoy-ease); }
-.mecoy-card:hover .arrow { transform: translateX(4px); }
+.mecoy-card:hover .arrow,
+.mecoy-card:focus-within .arrow { transform: translateX(4px); }
 
 .mecoy-metric-grid {
   display: grid;
@@ -252,9 +259,14 @@ body {
               border-color var(--mecoy-base) var(--mecoy-ease);
 }
 .mecoy-filter__item:hover,
-.mecoy-filter__item.is-active {
+.mecoy-filter__item.is-active,
+.mecoy-filter__item[aria-current="page"] {
   color: var(--mecoy-navy);
   border-color: var(--mecoy-navy);
+}
+.mecoy-filter__item:focus-visible {
+  outline: none;
+  box-shadow: 0 4px 0 -1px rgba(26, 43, 60, 0.2);
 }
 
 /* =========================================================

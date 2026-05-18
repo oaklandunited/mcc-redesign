@@ -48,15 +48,18 @@ add_shortcode( 'mecoy_sector_filter', function () {
 	ob_start();
 	echo '<nav class="mecoy-filter" aria-label="' . esc_attr__( 'Filter by sector', 'mecoy' ) . '">';
 	printf(
-		'<a class="mecoy-filter__item%s" href="%s">%s</a>',
+		'<a class="mecoy-filter__item%s"%s href="%s">%s</a>',
 		$current ? '' : ' is-active',
+		$current ? '' : ' aria-current="page"',
 		esc_url( get_post_type_archive_link( 'case_study' ) ),
 		esc_html__( 'All', 'mecoy' )
 	);
 	foreach ( $terms as $term ) {
+		$is_current_term = ( $current === $term->term_id );
 		printf(
-			'<a class="mecoy-filter__item%s" href="%s">%s</a>',
-			$current === $term->term_id ? ' is-active' : '',
+			'<a class="mecoy-filter__item%s"%s href="%s">%s</a>',
+			$is_current_term ? ' is-active' : '',
+			$is_current_term ? ' aria-current="page"' : '',
 			esc_url( get_term_link( $term ) ),
 			esc_html( $term->name )
 		);

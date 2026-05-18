@@ -1,0 +1,5 @@
+## 2026-05-18 - Keyboard Navigation Parity and Semantic Active States
+
+**Learning:** When building complex custom link/card components (like `.mecoy-card` with nested animated `.arrow` elements), relying solely on `:hover` leaves keyboard users without the necessary visual feedback that an element is interactive. Using `:focus-within` on parent containers perfectly mirrors the mouse `:hover` experience for keyboard users without needing extra JS. Additionally, while visual active classes like `.is-active` exist, screen readers only correctly announce the active state of navigation-like lists when `aria-current="page"` (or true) is applied to the active node.
+
+**Action:** Always map `:focus-within` alongside `:hover` for interactive parent containers containing nested animated elements, and strictly ensure that structural `.is-active` or `.current` classes are paired with their semantic `aria-current` equivalent in custom PHP rendering.
