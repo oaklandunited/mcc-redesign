@@ -121,6 +121,10 @@ body {
   border-radius: 0;
   transition: color var(--mecoy-base) var(--mecoy-ease);
 }
+.mecoy-button .elementor-button:focus-visible {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 2px;
+}
 .mecoy-button .elementor-button::before {
   content: "";
   position: absolute;
@@ -255,6 +259,11 @@ body {
 .mecoy-filter__item.is-active {
   color: var(--mecoy-navy);
   border-color: var(--mecoy-navy);
+}
+.mecoy-filter__item:focus-visible {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 4px;
+  border-radius: 2px;
 }
 
 /* =========================================================
