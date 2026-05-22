@@ -121,6 +121,10 @@ body {
   border-radius: 0;
   transition: color var(--mecoy-base) var(--mecoy-ease);
 }
+.mecoy-button .elementor-button:focus-visible {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 4px;
+}
 .mecoy-button .elementor-button::before {
   content: "";
   position: absolute;
@@ -207,6 +211,10 @@ body {
   transform: translateY(-2px);
   box-shadow: 0 12px 40px -20px rgba(26, 43, 60, 0.18);
 }
+.mecoy-card:focus-visible {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 4px;
+}
 .mecoy-card .arrow { transition: transform var(--mecoy-base) var(--mecoy-ease); }
 .mecoy-card:hover .arrow { transform: translateX(4px); }
 
@@ -255,6 +263,11 @@ body {
 .mecoy-filter__item.is-active {
   color: var(--mecoy-navy);
   border-color: var(--mecoy-navy);
+}
+.mecoy-filter__item:focus-visible {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 4px;
+  border-radius: 2px;
 }
 
 /* =========================================================
