@@ -1,0 +1,3 @@
+## 2024-05-18 - Custom Taxonomy Filter ARIA and Global Focus Visible
+**Learning:** Custom taxonomy filters generated via shortcodes often lack `aria-current="page"` for the active item, making it difficult for screen reader users to identify the current active filter state. Additionally, while custom themes often have resets, global `:focus-visible` states may be omitted, leaving keyboard navigators without clear visual focus rings on links, buttons, inputs, and tabbed elements.
+**Action:** When building or modifying custom filter menus, always append `aria-current="page"` conditionally to the active element. Ensure a base global `:focus-visible` reset using brand primary colors is present in the main stylesheet (`style.css`).
