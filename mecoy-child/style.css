@@ -59,6 +59,12 @@ body {
 
 .elementor-widget:not(:last-child) { margin-bottom: 0; }
 
+/* Global Focus Styles */
+*:focus-visible:not(.elementor-field) {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 2px;
+}
+
 /* =========================================================
  * 03 · Skip Link (a11y)
  * ====================================================== */
@@ -138,6 +144,7 @@ body {
   color: var(--mecoy-navy);
 }
 .mecoy-button--inverted .elementor-button::before { background: var(--mecoy-paper); }
+.mecoy-button--inverted .elementor-button:focus-visible { outline-color: var(--mecoy-off-white); }
 
 .mecoy-button--ghost .elementor-button {
   background: transparent;
