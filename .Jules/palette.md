@@ -1,0 +1,3 @@
+## 2024-05-26 - Global focus-visible in Elementor themes
+**Learning:** When adding global `:focus-visible` styles to an Elementor-based theme, it is critical to exclude `.elementor-field` inputs. Elementor form fields are designed to handle their own focus states using `box-shadow` and `border-color`. Applying a global `outline` to these fields results in conflicting, double-focus styling.
+**Action:** Always use `:focus-visible:not(.elementor-field)` when applying global focus indicators in Elementor projects to ensure form inputs retain their intended design.
