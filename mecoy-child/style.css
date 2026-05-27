@@ -57,6 +57,12 @@ body {
   color: var(--mecoy-off-white);
 }
 
+/* Global focus visibility for keyboard navigation, excluding Elementor fields which have custom focus styles */
+:focus-visible:not(.elementor-field) {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 2px;
+}
+
 .elementor-widget:not(:last-child) { margin-bottom: 0; }
 
 /* =========================================================
