@@ -45,6 +45,8 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 /* =========================================================
  * 02 · Base Resets
  * ====================================================== */
+*:focus-visible:not(.elementor-field) { outline: 2px solid var(--mecoy-navy); outline-offset: 2px; border-radius: 2px; }
+
 body {
   font-family: var(--mecoy-font-body);
   color: var(--mecoy-slate);
