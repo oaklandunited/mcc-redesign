@@ -58,6 +58,12 @@ body {
 }
 
 .elementor-widget:not(:last-child) { margin-bottom: 0; }
+/* Global Focus Visible */
+:focus-visible:not(.elementor-field) {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 2px;
+}
+
 
 /* =========================================================
  * 03 · Skip Link (a11y)
