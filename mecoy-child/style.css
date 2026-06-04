@@ -76,6 +76,15 @@ body {
 .skip-link:focus { left: 16px; top: 16px; }
 
 /* =========================================================
+ * 03a · Accessibility: Global Focus Styles
+ * ====================================================== */
+*:focus-visible:not(.elementor-field) {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* =========================================================
  * 04 · Header — apply class .mecoy-header to outer container
  * ====================================================== */
 .mecoy-header {
