@@ -1,0 +1,3 @@
+## 2024-06-08 - Global Focus Visible Styling
+**Learning:** In the Mecoy child theme, Elementor form fields (`.elementor-field`) handle their own focus styling via `box-shadow` and `border-color`. Applying global `:focus-visible` without excluding them causes conflicting or double-focus styles.
+**Action:** Exclude `.elementor-field` when applying global `:focus-visible` keyboard accessibility styles to ensure a clean experience.
