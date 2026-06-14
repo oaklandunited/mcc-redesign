@@ -59,6 +59,13 @@ body {
 
 .elementor-widget:not(:last-child) { margin-bottom: 0; }
 
+/* Global keyboard focus styles, excluding Elementor fields which manage their own focus */
+:focus-visible:not(.elementor-field) {
+  outline: 3px solid var(--mecoy-navy);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
 /* =========================================================
  * 03 · Skip Link (a11y)
  * ====================================================== */
