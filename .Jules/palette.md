@@ -1,0 +1,3 @@
+## 2024-06-23 - Elementor Form Field Focus Styles
+**Learning:** Elementor form fields (`.elementor-field`) handle their own focus styling via `box-shadow` and `border-color`. Applying global `:focus-visible` outlines directly on all interactive elements will clash and create double focus rings on these inputs.
+**Action:** Exclude `.elementor-field` when applying global `:focus-visible` accessibility styles to maintain clean form designs in this Elementor setup.
