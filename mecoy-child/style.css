@@ -60,8 +60,17 @@ body {
 .elementor-widget:not(:last-child) { margin-bottom: 0; }
 
 /* =========================================================
- * 03 · Skip Link (a11y)
+ * 03 · Accessibility & Focus States
  * ====================================================== */
+:focus-visible {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 4px;
+}
+
+.elementor-field:focus-visible {
+  outline: none; /* Let Elementor handle form field focus via box-shadow */
+}
+
 .skip-link {
   position: absolute;
   left: -9999px;
