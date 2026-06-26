@@ -60,8 +60,13 @@ body {
 .elementor-widget:not(:last-child) { margin-bottom: 0; }
 
 /* =========================================================
- * 03 · Skip Link (a11y)
+ * 03 · Accessibility (a11y)
  * ====================================================== */
+:focus-visible:not(.elementor-field) {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 4px;
+}
+
 .skip-link {
   position: absolute;
   left: -9999px;
