@@ -57,6 +57,12 @@ body {
   color: var(--mecoy-off-white);
 }
 
+/* Accessibility: Global focus indicator for keyboard navigation */
+:focus-visible:not(.elementor-field) {
+  outline: 2px solid var(--mecoy-navy);
+  outline-offset: 3px;
+}
+
 .elementor-widget:not(:last-child) { margin-bottom: 0; }
 
 /* =========================================================
