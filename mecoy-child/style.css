@@ -57,6 +57,11 @@ body {
   color: var(--mecoy-off-white);
 }
 
+:focus-visible:not(.elementor-field) {
+  outline: 2px dashed var(--mecoy-navy);
+  outline-offset: 4px;
+}
+
 .elementor-widget:not(:last-child) { margin-bottom: 0; }
 
 /* =========================================================
